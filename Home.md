@@ -38,7 +38,17 @@ OLAD is not tied to one domain. Cadastre, utilities, planning, field data or a s
 - **Validated before it lands.** Geometry validity and layer rules are checked before a change is accepted, with translatable messages (English and German).
 - **Client-side tools.** Local layers, import, export, a table view and layer styles all work in the browser without a server.
 
-## Where to go next
+## User guide
+
+New to OLAD? Start with the [user interface](User-Interface) and [edit mode and layers](Edit-Mode-and-Layers).
+
+- **Tools:** [Drawing tools](Drawing-Tools) · [Modify tools](Modify-Tools) · [Precision aids](Precision-Aids) · [Measuring](Measuring) · [Templates](Templates)
+- **Data:** [Attributes and table](Attributes-and-Table) · [Import and export](Import-and-Export) · [Undo and saving](Undo-and-Saving) · [Keyboard shortcuts](Keyboard-Shortcuts)
+- **Workflows:** [A parcel with exact dimensions](Workflow-Precise-Parcel) · [Correcting roads](Workflow-Road-Corrections) · [Sketch first, assign later](Workflow-Sketch-Then-Assign) · [Import, edit, export](Workflow-Import-Edit-Export)
+
+![The OLAD screen](images/ui-overview.png)
+
+## For developers
 
 - [README: install and quick start](https://github.com/marcobradtke79/olad#readme)
 - [Configuration reference](https://github.com/marcobradtke79/olad/blob/main/docs/configuration.md)
