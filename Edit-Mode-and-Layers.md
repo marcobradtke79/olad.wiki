@@ -72,7 +72,7 @@ Click <img src="images/icons/addLayer.png" width="20" alt=""> **New layer** besi
 3. Add **attributes** with **Add attribute**: a name, a type (text, number, whole number, yes / no, list of values, date), an optional label, required or not, and a default.
 4. Click **Create layer**.
 
-Local layers are kept in your browser (on the reference page; your application decides). They are fully editable, but their objects are **not** sent to the server when you save. Use them for notes, plans and imported data, and [export](Import-and-Export) them when you need a file. The **Settings** button on their row renames them, changes their attributes or deletes them.
+Local layers are kept in your browser on the reference page. Other applications decide for themselves: if yours does not save them, they are lost when you reload the page. They are fully editable, but their objects are **not** sent to the server when you save. Use them for notes, plans and imported data, and [export](Import-and-Export) them when you need a file. The **Settings** button on their row renames them, changes their attributes or deletes them.
 
 ## Layer styles
 
