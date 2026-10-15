@@ -30,7 +30,7 @@ Open the **Layers** panel on the right of the map.
 | <img src="images/icons/eye.png" width="20" alt="">         | **Visible**    | Show or hide the layer.                                                                                                            |
 | <img src="images/icons/highlight.png" width="20" alt="">   | **Highlight**  | Draw every object of the layer in a strong highlight colour, to find them quickly.                                                 |
 | <img src="images/icons/table.png" width="20" alt="">       | **Table**      | Open the layer's objects as a table below the map. See [Attributes and table](Attributes-and-Table#table-view).                    |
-| <img src="images/icons/edit.png" width="20" alt="">        | **Edit**       | Make this the **active layer** and switch edit mode on. Press it again to clear the active layer. Greyed out for read-only layers. |
+| <img src="images/icons/edit.png" width="20" alt="">        | **Edit**       | Make this the **active layer** and switch edit mode on. Press it again to clear the active layer. If you switched edit mode off, it switches it back on and keeps the layer active. Greyed out for read-only layers. |
 | <img src="images/icons/moveToLayer.png" width="20" alt=""> | **Move draft** | Shown only while draft objects are selected: moves them into this layer. See [Drafts](#drafts).                                    |
 | <img src="images/icons/settings.png" width="20" alt="">    | **Settings**   | Only on your own local layers: rename, change attributes, delete.                                                                  |
 | <img src="images/icons/info.png" width="20" alt="">        | **Details**    | Show the geometry type, what you may do (insert, update, delete), the number of objects and more.                                  |
@@ -72,7 +72,7 @@ Click <img src="images/icons/addLayer.png" width="20" alt=""> **New layer** besi
 3. Add **attributes** with **Add attribute**: a name, a type (text, number, whole number, yes / no, list of values, date), an optional label, required or not, and a default.
 4. Click **Create layer**.
 
-Local layers are kept in your browser on the reference page. Other applications decide for themselves: if yours does not save them, they are lost when you reload the page. They are fully editable, but their objects are **not** sent to the server when you save. Use them for notes, plans and imported data, and [export](Import-and-Export) them when you need a file. The **Settings** button on their row renames them, changes their attributes or deletes them.
+Local layers are kept in your browser on the reference page. Other applications decide for themselves: if yours does not save them, they are lost when you reload the page. The layer's **Info** details tell you which applies: **Storage: this browser**, or **Storage: memory (lost on reload)**. They are fully editable, but their objects are **not** sent to the server when you save. Use them for notes, plans and imported data, and [export](Import-and-Export) them when you need a file. The **Settings** button on their row renames them, changes their attributes or deletes them.
 
 ## Layer styles
 

@@ -2,7 +2,7 @@
 
 **CAD-style design and construction for any OpenLayers map, as a flexible, general-purpose editing extension that runs entirely in the client.**
 
-> Applies to: version 0.1.0 ([releases](https://github.com/marcobradtke79/olad/releases)). Developers install the package file from the GitHub release, not from npm ([README → Install](https://github.com/marcobradtke79/olad#install)).
+> Applies to: version 0.1.1 ([releases](https://github.com/marcobradtke79/olad/releases)). Developers install the package file from the GitHub release, not from npm ([README → Install](https://github.com/marcobradtke79/olad#install)).
 
 ## What is OLAD?
 

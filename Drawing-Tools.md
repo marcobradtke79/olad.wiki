@@ -9,7 +9,7 @@ How to create new objects: points, lines, polygons, rectangles, circles, ellipse
 ## Before you draw
 
 1. Open the **Layers** panel and press <img src="images/icons/edit.png" width="20" alt=""> **Edit** on the layer you want to add to. This switches edit mode on and makes the layer active. Without an active layer, new objects go into the [Draft layer](Edit-Mode-and-Layers#drafts).
-2. Choose a tool from the **Draw** toolbar. Only the tools that fit the layer are enabled: polygon tools for a polygon layer, line tools for a line layer, point and text tools for a point layer.
+2. Choose a tool from the **Draw** toolbar. Only the tools that fit the layer are enabled: polygon tools for a polygon layer, line tools for a line layer, point and text tools for a point layer. If a drawing tool is already running when you switch layers, it keeps running for the new layer (its button stays pressed) and you can start drawing right away. Pressing a pressed button switches the tool off.
 3. Follow the **prompt on the command line**: it always says what the tool expects next.
 
 Every drawing tool works the same way:
